@@ -5,7 +5,7 @@ Application web complète (HTML / CSS / JavaScript pur, sans dépendance ni serv
 ## Lancer l'application
 
 Ouvrez simplement `index.html` dans un navigateur, ou via GitHub Pages :
-`https://dickoadama.github.io/AALCGT/boulangerie/`
+`https://dickoadama.github.io/gestion-boulangerie/`
 
 ## Modules
 
@@ -35,7 +35,7 @@ Ouvrez simplement `index.html` dans un navigateur, ou via GitHub Pages :
 ## Structure
 
 ```
-boulangerie/
+.
 ├── index.html          # Structure et point d'entrée
 ├── css/styles.css      # Styles + thèmes + responsive
 └── js/
